@@ -1,11 +1,4 @@
-Your Markdown file is ready
-[file-tag: code-generated-file-0-1782393638020166209]
 
-Baik, ini adalah file `README-v2.md` versi panjang dan sangat lengkap. Isinya telah diperluas dengan standar dokumentasi repositori profesional skala produksi/industri, mencakup latar belakang masalah yang mendalam, fitur rinci, struktur direktori lengkap dari `res` hingga file konfigurasi, panduan instalasi mendetail (HP fisik vs emulator), detail konversi Figma, hingga rencana pengembangan (roadmap) ke depan.
-
-Kamu bisa menyalin kode Markdown di bawah ini ke repositori GitHub kamu:
-
-```markdown
 # 📱 Rukun Tetangga (RT) Smart Security & Management Application
 
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://android.com)
