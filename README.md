@@ -67,6 +67,22 @@ Aplikasi ini dibangun menggunakan standar pengembangan Android modern dengan spe
 
 ---
 
+### Tampilan Page' dari Keamanan RT
+1. Splash Screen
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/6c400dc8-000b-41e7-a3f3-7b58c377f16b" />
+2. Form Login
+   <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/316a6cb1-a1a8-4525-be40-95390099f1bd" />
+3. Dashboard
+   <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/8cf6f83b-cb98-4d80-9279-f9177cfd0426" />
+4. Page Laporan
+   <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/fe6e406c-8731-4868-99fb-27da373e51cf" />
+5. Page Pengumuman
+   <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/bf005f24-2d79-4095-b9bf-4e2b76026cf6" />
+6. Page No Kontak Orang Penting di RT tersebut
+   <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/59ba4a9a-f6b6-4948-a217-de89336685b4" />
+
+   
+
 ## 📂 4. Struktur Direktori Proyek Lengkap
 
 Berikut adalah pemetaan pohon direktori (*directory tree*) dari proyek aplikasi ini pada modul `app/src/main/`:
@@ -106,3 +122,7 @@ app/src/main/
     │   ├── strings.xml               # Lokalisasi dan manajemen teks aplikasi
     │   └── themes.xml                # Pengaturan tema global (Style, NoActionBar, dll)
     └── mipmap/                       # Ikon peluncur aplikasi (App Launcher Icons
+
+
+
+---
